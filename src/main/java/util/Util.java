@@ -5,8 +5,10 @@ public class Util {
         String strInTitleCase = "";
         String[] words = str.split(" ");
         for (String word : words) {
-            String wordInTitleCase = word.substring(0, 1).toUpperCase() + word.substring(1).toLowerCase();
-            strInTitleCase += wordInTitleCase + " ";
+            if (!word.isEmpty()) {
+                String wordInTitleCase = word.substring(0, 1).toUpperCase() + word.substring(1).toLowerCase();
+                strInTitleCase += wordInTitleCase + " ";
+            }
         }
         return strInTitleCase.trim();
     }
