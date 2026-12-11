@@ -20,10 +20,10 @@ public class Department {
      * @param departmentName the department name
      * @return true if the department name is valid
      */
-    static boolean isDepartmentNameValid(String departmentName) {
+    public static boolean isDepartmentNameValid(String departmentName) {
         for (int i = 0; i < departmentName.length(); i++) {
             char c = departmentName.charAt(i);
-            if (!Character.isLetter(c) || !Character.isSpaceChar(c)) {
+            if (!Character.isLetter(c) && !Character.isSpaceChar(c)) {
                 return false;
             }
         }
@@ -38,7 +38,6 @@ public class Department {
         } else {
             this.departmentId = null;
             this.departmentName = null;
-
         }
 
     }
