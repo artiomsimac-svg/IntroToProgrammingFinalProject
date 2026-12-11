@@ -19,6 +19,11 @@ public class Address {
         QC, ON, SK, PE, NS, NL, NB, MB, BC, AB
     }
 
+    /**
+     * checks if the postal code is valid or not, meaning it is 6 in length and alternates letters and numbers
+     * @param postalCode the postal code
+     * @return true if the postal code is valid
+     */
     public static boolean isPostalCodeValid(String postalCode) {
         if (postalCode == null || postalCode.length() != 6) {
             return false;
