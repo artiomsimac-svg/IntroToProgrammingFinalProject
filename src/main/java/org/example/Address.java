@@ -4,6 +4,7 @@ import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.Setter;
 import lombok.ToString;
+import util.Util;
 
 @ToString
 @EqualsAndHashCode
@@ -47,8 +48,8 @@ public class Address {
     public Address(int streetNo, String street, String city, Province province, String postalCode) {
         if (isPostalCodeValid(postalCode)) {
             this.streetNo = streetNo;
-            this.street = street;
-            this.city = city;
+            this.street = Util.toTitleCase(street);
+            this.city = Util.toTitleCase(city);
             this.province = province;
             this.postalCode = postalCode.toUpperCase();
         } else {
