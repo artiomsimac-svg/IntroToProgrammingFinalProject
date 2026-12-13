@@ -177,4 +177,8 @@ public class Course {
         student.dropCourse(this);
         return true;
     }
+
+    public void setCourseName(String courseName) {
+        this.courseName = Util.toTitleCase(courseName);
+    }
 }

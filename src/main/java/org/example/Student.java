@@ -34,7 +34,6 @@ public class Student {
         nextId++;
     }
 
-
     /**
      * registers a course for this student and adds this student to the course
      * @param course the course
@@ -88,5 +87,9 @@ public class Student {
                 ", department=" + department +
                 ", registeredCourses=[" + courses + "]" +
                 '}';
+    }
+
+    public void setStudentName(String studentName) {
+        this.studentName = Util.toTitleCase(studentName);
     }
 }
