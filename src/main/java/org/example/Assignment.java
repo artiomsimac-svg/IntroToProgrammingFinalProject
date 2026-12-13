@@ -1,8 +1,14 @@
 package org.example;
 
+import lombok.Getter;
+import lombok.ToString;
+
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+@Getter
+@ToString
 public class Assignment {
     private String assignmentId;
     private String assignmentName;
@@ -50,13 +56,12 @@ public class Assignment {
         }
     }
 
-    @Override
-    public String toString() {
-        return "Assignment{" +
-                "assignmentId='" + assignmentId + '\'' +
-                ", assignmentName='" + assignmentName + '\'' +
-                ", weight=" + weight +
-                '}';
+    public Assignment(String assignmentName, double weight) {
+        this.assignmentId = String.format("A%02d", nextId);
+        this.assignmentName = assignmentName;
+        this.weight = weight;
+        this.scores = new ArrayList<>();
+        nextId++;
     }
 
 }
