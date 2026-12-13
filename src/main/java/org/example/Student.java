@@ -8,7 +8,7 @@ import util.Util;
 import java.util.ArrayList;
 import java.util.List;
 
-@EqualsAndHashCode
+@EqualsAndHashCode(exclude = "registeredCourses")
 @Getter
 public class Student {
     private String studentId;

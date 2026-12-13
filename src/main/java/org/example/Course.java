@@ -8,7 +8,7 @@ import util.Util;
 import java.util.ArrayList;
 import java.util.List;
 
-@EqualsAndHashCode
+@EqualsAndHashCode(exclude = {"registeredStudents", "finalScores"})
 @Getter
 public class Course {
     private String courseId;
@@ -81,6 +81,12 @@ public class Course {
         return averages;
     }
 
+    /**
+     * Adds an assigments
+     * @param assignmentName the assignment name
+     * @param weight the assignment weight
+     * @return true if the assigment was set correctly and added
+     */
     public boolean addAssignment(String assignmentName, double weight) {
         Assignment assignment = new Assignment(assignmentName, weight);
         for (int i = 0; i < registeredStudents.size(); i++) {

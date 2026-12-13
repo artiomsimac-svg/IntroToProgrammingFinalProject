@@ -17,6 +17,10 @@ public class Assignment {
 
     private static int nextId = 1;
 
+    /**
+     * claculates the average score of an assigment
+     * @return the average score of the assigment
+     */
     public double calcAssignmentAvg() {
         int sum = 0;
         int count = 0;
@@ -33,6 +37,9 @@ public class Assignment {
         return (double) sum / count;
     }
 
+    /**
+     * generates a random score for assignments
+     */
     public void generateRandomScore() {
         Random random = new Random();
 

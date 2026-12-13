@@ -1,6 +1,12 @@
 package util;
 
 public class Util {
+
+    /**
+     * converts any string into title case form for example "one two three four" -> "One Two Three Four"
+     * @param str the original string
+     * @return the string in title case
+     */
     public static String toTitleCase(String str) {
         String strInTitleCase = "";
         String[] words = str.split(" ");
